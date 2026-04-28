@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Brand navy used in top bar & sidebar accents */
+    --primary: 222 45% 22%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 210 40% 96%;
+    --accent-foreground: 222 47% 11%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 222 45% 22%;
+
+    --radius: 0.75rem;
+
+    /* Sales Report custom palette */
+    --topbar: 218 40% 22%;
+    --topbar-foreground: 0 0% 100%;
+
+    --sidebar-bg: 218 40% 18%;
+    --sidebar-foreground: 0 0% 92%;
+    --sidebar-active: 0 75% 60%;
+
+    --report-panel: 210 50% 96%;
+    --report-panel-border: 214 32% 88%;
+
+    --table-bg: 215 60% 95%;
+    --table-header: 0 0% 100%;
+
+    --stat-green: 138 55% 88%;
+    --stat-green-icon: 142 70% 45%;
+    --stat-yellow: 55 80% 88%;
+    --stat-yellow-icon: 38 90% 55%;
+    --stat-purple: 270 60% 90%;
+    --stat-purple-icon: 270 60% 60%;
+
+    --status-paid: 142 70% 38%;
+    --status-unpaid: 0 75% 55%;
+    --cash-green: 142 70% 42%;
+    --credit-red: 0 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
